@@ -1,0 +1,20 @@
+<div class="div_p">
+  <form [formGroup]="form" id="black-form" class="p-fluid black-form" (ngSubmit)="submit()">
+    <div class="p-field">
+      <label for="username">Usuário</label>
+      <input id="username" type="text" pInputText formControlName="username" placeholder="Nome do usuário" />
+    </div>
+
+    <div class="p-field">
+      <label for="email">E-mail</label>
+      <input id="email" type="email" pInputText formControlName="email" placeholder="seu@email.com" />
+    </div>
+
+    <div class="p-field">
+      <label for="password">Senha</label>
+      <input id="password" type="password" pInputText formControlName="password" placeholder="Senha" />
+    </div>
+
+    <button pButton type="submit" label="Enviar" class="p-button-secondary black-button"></button>
+  </form>
+</div>
